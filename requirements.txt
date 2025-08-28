@@ -1,0 +1,6 @@
+textblob==0.17.1
+streamlit==1.28.1
+numpy==1.24.3
+plotly==5.17.0
+pandas==2.0.3
+sqlite3
